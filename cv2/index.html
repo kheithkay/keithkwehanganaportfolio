@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keith Kwehangana Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Locomotive Scroll -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-800 font-sans">
+
+  <!-- Locomotive Scroll container -->
+  <div data-scroll-container>
+
+    <!-- Canvas background -->
+    <canvas id="bg"></canvas>
+
+    <!-- Hero Section -->
+    <section id="home" class="h-screen flex items-center justify-center text-center text-white bg-blue-900 relative z-10" data-scroll-section>
+      <div class="space-y-6">
+        <h1 class="text-5xl font-extrabold" id="heroTitle">Keith Kwehangana</h1>
+        <p class="text-xl font-light">Civil Engineering Portfolio</p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 bg-white text-center relative z-10" data-scroll-section>
+      <h2 class="text-3xl font-bold mb-4">About Me</h2>
+      <p class="max-w-3xl mx-auto text-lg">Final-year Civil Engineering student at Makerere University, passionate about structural innovation, project management, and engineering law. Skilled in Revit, AutoCAD, QA/QC, procurement, and team collaboration.</p>
+    </section>
+
+    <!-- Journey Section -->
+    <section id="journey" class="py-24 px-6 bg-blue-50 relative z-10" data-scroll-section>
+      <h2 class="text-3xl font-bold mb-10 text-center">My Journey</h2>
+      <div class="max-w-3xl mx-auto space-y-6">
+        <div class="p-6 bg-white rounded-lg shadow-lg">
+          <h3 class="text-xl font-semibold">Ministry of Works and Transport (2023)</h3>
+          <p class="text-sm">Namugongo–Nsansa Road project: surveying, construction, documentation.</p>
+        </div>
+        <div class="p-6 bg-white rounded-lg shadow-lg">
+          <h3 class="text-xl font-semibold">National Housing (2024)</h3>
+          <p class="text-sm">Pride Project in Naalya & Crested Towers gym: QA/QC, design support.</p>
+        </div>
+        <div class="p-6 bg-white rounded-lg shadow-lg">
+          <h3 class="text-xl font-semibold">Aswangah Construction (2021–Now)</h3>
+          <p class="text-sm">Site Clerk & Procurement Manager: hiring, procurement, reporting.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Affiliations Section -->
+    <section id="affiliations" class="py-24 px-6 bg-white text-center relative z-10" data-scroll-section>
+      <h2 class="text-3xl font-bold mb-4">Professional Affiliations</h2>
+      <ul class="space-y-2">
+        <li>🔹 Student Member, Uganda Institution of Professional Engineers (UIPE)</li>
+        <li>🔹 Former Cabinet Member, Makerere Engineering Society</li>
+      </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 bg-blue-100 text-center relative z-10" data-scroll-section>
+      <h2 class="text-3xl font-bold mb-4">Contact</h2>
+      <p>Email: <a href="mailto:keithkwehangana@gmail.com" class="text-blue-800 font-medium">keithkwehangana@gmail.com</a></p>
+      <p>Phone: <a href="tel:+256779546593" class="text-blue-800 font-medium">+256 779 546593</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/keith-kwehangana-901415222" target="_blank" class="text-blue-800 font-medium">View Profile</a></p>
+    </section>
+
+  </div> <!-- end scroll-container -->
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="particles.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

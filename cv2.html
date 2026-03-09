@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keith Kwehangana | Civil Engineering Portfolio</title>
+    <meta name="description" content="Portfolio of Keith Kwehangana showcasing civil engineering internships, project roles, procurement and site management experience.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#1D4ED8',
+                        'secondary': '#2563EB',
+                        'light': '#F8FAFC',
+                        'dark': '#1E293B'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out'
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' }
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-section {
+            background-image: linear-gradient(rgba(29, 78, 216, 0.7), rgba(29, 78, 216, 0.7)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            width: 2px;
+            background-color: rgba(29, 78, 216, 0.2);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 31px;
+            }
+        }
+        .timeline-card:nth-child(even) {
+            padding-left: 0;
+            padding-right: calc(50% + 20px);
+        }
+        .timeline-card:nth-child(odd) {
+            padding-left: calc(50% + 20px);
+            padding-right: 0;
+        }
+        @media (max-width: 768px) {
+            .timeline-card:nth-child(even),
+            .timeline-card:nth-child(odd) {
+                padding-left: 70px;
+                padding-right: 15px;
+            }
+        }
+        .skill-bar {
+            height: 8px;
+            background-color: #E2E8F0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .skill-progress {
+            height: 100%;
+            background-color: #1D4ED8;
+            border-radius: 4px;
+        }
+        .active {
+            color: #1D4ED8;
+            border-bottom: 2px solid #1D4ED8;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+<!-- All sections like #about, #journey, etc., should now include dynamic backgrounds and AOS animations -->
+<!-- For example: -->
+<section id="about" class="py-20 px-4 bg-gradient-to-br from-white via-blue-50 to-white transition-all duration-700" data-aos="fade-up">
+  <!-- your About content -->
+</section>
+
+<section id="journey" class="py-20 px-4 bg-gradient-to-br from-white via-blue-100 to-gray-50 transition-all duration-700" data-aos="fade-up">
+  <!-- your Journey content -->
+</section>
+
+<section id="affiliations" class="py-20 px-4 bg-gradient-to-br from-gray-50 via-blue-50 to-white transition-all duration-700" data-aos="fade-up">
+  <!-- your Affiliations content -->
+</section>
+
+<!-- Be sure each internal block or card includes data-aos attributes -->
+<!-- Load AOS script before closing body tag -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>

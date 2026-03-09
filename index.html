@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keith Kwehangana | Civil Engineering Portfolio</title>
+    <meta name="description" content="Portfolio of Keith Kwehangana showcasing civil engineering internships, project roles, procurement and site management experience.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#1D4ED8',
+                        'secondary': '#2563EB',
+                        'light': '#F8FAFC',
+                        'dark': '#1E293B'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out'
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' }
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-section {
+            background-image: linear-gradient(rgba(29, 78, 216, 0.7), rgba(29, 78, 216, 0.7)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            width: 2px;
+            background-color: rgba(29, 78, 216, 0.2);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 31px;
+            }
+        }
+        
+        .timeline-card:nth-child(even) {
+            padding-left: 0;
+            padding-right: calc(50% + 20px);
+        }
+        
+        .timeline-card:nth-child(odd) {
+            padding-left: calc(50% + 20px);
+            padding-right: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .timeline-card:nth-child(even),
+            .timeline-card:nth-child(odd) {
+                padding-left: 70px;
+                padding-right: 15px;
+            }
+        }
+        
+        .skill-bar {
+            height: 8px;
+            background-color: #E2E8F0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        
+        .skill-progress {
+            height: 100%;
+            background-color: #1D4ED8;
+            border-radius: 4px;
+        }
+        
+        .active {
+            color: #1D4ED8;
+            border-bottom: 2px solid #1D4ED8;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-bold text-primary">Keith Kwehangana</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-sm font-medium hover:text-primary transition active">Home</a>
+                    <a href="#about" class="text-sm font-medium hover:text-primary transition">About</a>
+                    <a href="#journey" class="text-sm font-medium hover:text-primary transition">My Journey</a>
+                    <a href="#affiliations" class="text-sm font-medium hover:text-primary transition">Affiliations</a>
+                    <a href="#contact" class="text-sm font-medium hover:text-primary transition">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-primary focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white pb-3 px-4">
+            <a href="#home" class="block py-2 text-sm font-medium hover:text-primary transition">Home</a>
+            <a href="#about" class="block py-2 text-sm font-medium hover:text-primary transition">About</a>
+            <a href="#journey" class="block py-2 text-sm font-medium hover:text-primary transition">My Journey</a>
+            <a href="#affiliations" class="block py-2 text-sm font-medium hover:text-primary transition">Affiliations</a>
+            <a href="#contact" class="block py-2 text-sm font-medium hover:text-primary transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section flex items-center justify-center text-center text-white">
+        <div class="max-w-3xl px-4 animate-fade-in">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6 animate-slide-up">Building the Future, One Structure at a Time</h1>
+            <p class="text-xl mb-8 animate-slide-up">Hi, I'm Keith Kwehangana, Civil Engineering student at Makerere University.</p>
+            <div class="space-x-4 animate-slide-up">
+                <a href="#journey" class="inline-block bg-white text-primary px-6 py-3 rounded-full font-medium hover:bg-opacity-90 transition shadow-lg">Explore My Journey</a>
+                <a href="#contact" class="inline-block border-2 border-white text-white px-6 py-3 rounded-full font-medium hover:bg-white hover:bg-opacity-10 transition">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">About Me</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-fade-in">
+                    <p class="text-lg mb-6">
+                        I'm Keith Kwehangana, final-year Civil Engineering student at Makerere University, set to graduate January 2026. My passions lie in Structural Engineering, Project Management, Engineering Law, Humanities, Health and Safety and Environmental Engineering Practices.
+                    </p>
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="text-xl font-semibold text-primary mb-2">Education</h3>
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <div class="flex items-start mb-4">
+                                    <div class="bg-primary p-2 rounded-full mr-4">
+                                        <i class="fas fa-graduation-cap text-white"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-medium">Makerere University</h4>
+                                        <p class="text-gray-600">Bachelor's in Civil Engineering (2026)</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="bg-primary p-2 rounded-full mr-4">
+                                        <i class="fas fa-school text-white"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-medium">Seta High School</h4>
+                                        <p class="text-gray-600">Advanced Level Education</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="animate-fade-in">
+                    <div class="bg-gray-50 rounded-lg p-6">
+                        <h3 class="text-xl font-semibold text-primary mb-4">Technical Skills</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-medium">Structural Analysis & Design</span>
+                                    <span class="text-primary">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-medium">Surveying Tools</span>
+                                    <span class="text-primary">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-medium">Quantity Surveying</span>
+                                    <span class="text-primary">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-medium">QA/QC Processes</span>
+                                    <span class="text-primary">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-medium">Project Scheduling</span>
+                                    <span class="text-primary">82%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 82%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-medium">Health & Safety Management</span>
+                                    <span class="text-primary">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h3 class="text-xl font-semibold text-primary mt-8 mb-4">Software Proficiency</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-primary px-3 py-1 rounded-full text-sm">AutoCAD</span>
+                            <span class="bg-blue-100 text-primary px-3 py-1 rounded-full text-sm">Revit</span>
+                            <span class="bg-blue-100 text-primary px-3 py-1 rounded-full text-sm">Prokon</span>
+                            <span class="bg-blue-100 text-primary px-3 py-1 rounded-full text-sm">Robot Structural Software</span>
+                            <span class="bg-blue-100 text-primary px-3 py-1 rounded-full text-sm">Microsoft Project</span>
+                            <span class="bg-blue-100 text-primary px-3 py-1 rounded-full text-sm">Microsoft Office Suite</span>
+                            <span class="bg-blue-100 text-primary px-3 py-1 rounded-full text-sm">ETABS</span>
+                            <span class="bg-blue-100 text-primary px-3 py-1 rounded-full text-sm">Primavera P6</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-16 animate-fade-in">
+                <h3 class="text-xl font-semibold text-primary mb-6 text-center">Interpersonal Skills</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-gray-50 p-6 rounded-lg text-center card-hover transition duration-300">
+                        <div class="bg-primary/10 p-3 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-comments text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Communication</h4>
+                        <p class="text-gray-600">Effective verbal and written communication with teams and stakeholders.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg text-center card-hover transition duration-300">
+                        <div class="bg-primary/10 p-3 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-handshake text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Negotiation</h4>
+                        <p class="text-gray-600">Strong negotiation skills for procurement and conflict resolution.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg text-center card-hover transition duration-300">
+                        <div class="bg-primary/10 p-3 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-users text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Teamwork</h4>
+                        <p class="text-gray-600">Collaborative approach to working in multidisciplinary teams.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg text-center card-hover transition duration-300">
+                        <div class="bg-primary/10 p-3 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-clock text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Time Management</h4>
+                        <p class="text-gray-600">Effective scheduling and prioritization of tasks.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg text-center card-hover transition duration-300">
+                        <div class="bg-primary/10 p-3 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-file-alt text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Report Writing</h4>
+                        <p class="text-gray-600">Clear and concise documentation of project activities.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg text-center card-hover transition duration-300">
+                        <div class="bg-primary/10 p-3 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-user-friends text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Stakeholder Mediation</h4>
+                        <p class="text-gray-600">Bridging communication between different project entities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Journey Section -->
+    <section id="journey" class="py-20 px-4 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">My Professional Journey</h2>
+            
+            <div class="timeline relative">
+                <!-- Aswangah Construction Services Limited -->
+                <div class="timeline-card relative mb-12 animate-fade-in">
+                    <div class="bg-white p-6 rounded-xl shadow-md relative card-hover transition duration-300">
+                        <div class="absolute -left-3 top-6 w-6 h-6 rounded-full bg-primary flex items-center justify-center z-10 md:-left-3">
+                            <i class="fas fa-building text-white text-xs"></i>
+                        </div>
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                            <h3 class="text-xl font-semibold">Aswangah Construction Services Limited</h3>
+                            <span class="bg-primary text-white px-3 py-1 rounded-full text-sm mt-2 md:mt-0">2021 - Present</span>
+                        </div>
+                        <p class="text-gray-700 mb-4">Ongoing roles in procurement, site management, and structural coordination for multiple residential developments.</p>
+                        <button class="read-more-btn text-primary font-medium flex items-center">
+                            Read More <i class="fas fa-chevron-down ml-2 text-sm"></i>
+                        </button>
+                        <div class="more-details mt-4 hidden">
+                            <div class="border-t pt-4">
+                                <h4 class="font-medium mb-2">Projects:</h4>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Dashen Heights (condominium in Nsambya)</li>
+                                    <li>Multiple residential & estate developments</li>
+                                </ul>
+                                
+                                <h4 class="font-medium mt-4 mb-2">Roles & Career Growth:</h4>
+                                <h5 class="font-medium mt-3">Site Clerk (initial period):</h5>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Mediating between consultants, contractors, and workers</li>
+                                    <li>Handling hiring processes for site labor, coordinating payments</li>
+                                    <li>Writing daily/weekly site activity reports, documenting progress and issues</li>
+                                    <li>Ensuring clear communication channels on site</li>
+                                </ul>
+                                
+                                <h5 class="font-medium mt-3">Procurement Manager / Procurement Activities (later period):</h5>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Sourcing construction materials: researching suppliers, comparing offers</li>
+                                    <li>Negotiating with vendors: price, delivery timelines, quality terms</li>
+                                    <li>Managing procurement contracts: drafting or reviewing purchase orders, ensuring compliance</li>
+                                    <li>Evaluating bids: creating comparative statements, recommending suppliers</li>
+                                    <li>Inventory management: tracking stock use, reordering schedules</li>
+                                    <li>Quality compliance: ensuring delivered materials meet specifications</li>
+                                    <li>Budget tracking: monitoring procurement spend vs. allocated budgets</li>
+                                    <li>Relationship-building: maintaining good supplier relations for smoother delivery</li>
+                                </ul>
+                                
+                                <h4 class="font-medium mt-4 mb-2">Learnings/Highlights:</h4>
+                                <p>Improved procurement workflows, enhanced reporting accuracy, deeper understanding of supply chain in construction, leadership in coordinating resources, boosting site efficiency.</p>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- National Housing Construction Company -->
+                <div class="timeline-card relative mb-12 animate-fade-in">
+                    <div class="bg-white p-6 rounded-xl shadow-md relative card-hover transition duration-300">
+                        <div class="absolute -left-3 top-6 w-6 h-6 rounded-full bg-primary flex items-center justify-center z-10 md:-left-3">
+                            <i class="fas fa-home text-white text-xs"></i>
+                        </div>
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                            <h3 class="text-xl font-semibold">National Housing Construction Company</h3>
+                            <span class="bg-primary text-white px-3 py-1 rounded-full text-sm mt-2 md:mt-0">June 2024 - August 2024</span>
+                        </div>
+                        <p class="text-gray-700 mb-4">Worked on two major projects: Conducted quality assurance for the Naalya Pride Project, and separately completed the architectural structural design and detailing for the roof of a gym at Crested Towers.</p>
+                        <button class="read-more-btn text-primary font-medium flex items-center">
+                            Read More <i class="fas fa-chevron-down ml-2 text-sm"></i>
+                        </button>
+                        <div class="more-details mt-4 hidden">
+                            <div class="border-t pt-4">
+                                <h4 class="font-medium mb-2">Projects:</h4>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Naalya Pride Project - Quality assurance role</li>
+                                    <li>Crested Towers Gym - Architectural structural design and roof detailing</li>
+                                </ul>
+                                
+                                <h4 class="font-medium mt-4 mb-2">Role & Activities:</h4>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Quality assurance: inspections, checklist implementation, reporting defects</li>
+                                    <li>Project management tasks: coordinating sub-teams, tracking progress, scheduling activities</li>
+                                    <li>Health & Safety oversight: organizing safety briefings, ensuring compliance with site HSE procedures</li>
+                                    <li>Structural design support: assisted with the gym roof design for Crested Towers during this internship (roofing calculations, liaising with design engineers)</li>
+                                    <li>Quantity surveying and office work: cost tracking, measurement verification</li>
+                                </ul>
+                                
+                                <h4 class="font-medium mt-4 mb-2">Learnings/Highlights:</h4>
+                                <p>Implementing QA/QC procedures, coordinating safety protocols, engaging in actual roof structural design under supervision, refining office-based design and measurement skills.</p>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Ministry of Works and Transport -->
+                <div class="timeline-card relative mb-12 animate-fade-in">
+                    <div class="bg-white p-6 rounded-xl shadow-md relative card-hover transition duration-300">
+                        <div class="absolute -left-3 top-6 w-6 h-6 rounded-full bg-primary flex items-center justify-center z-10 md:-left-3">
+                            <i class="fas fa-road text-white text-xs"></i>
+                        </div>
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+                            <h3 class="text-xl font-semibold">Ministry of Works and Transport</h3>
+                            <span class="bg-primary text-white px-3 py-1 rounded-full text-sm mt-2 md:mt-0">June 2023 - August 2023</span>
+                        </div>
+                        <p class="text-gray-700 mb-4">Surveying and project coordination for the Namugongo–Nsansa Road project during summer internship.</p>
+                        <button class="read-more-btn text-primary font-medium flex items-center">
+                            Read More <i class="fas fa-chevron-down ml-2 text-sm"></i>
+                        </button>
+                        <div class="more-details mt-4 hidden">
+                            <div class="border-t pt-4">
+                                <h4 class="font-medium mb-2">Project:</h4>
+                                <p>Namugongo–Nsansa Road</p>
+                                
+                                <h4 class="font-medium mt-4 mb-2">Role & Activities:</h4>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Surveying tasks: setting out, leveling, data collection</li>
+                                    <li>Quantity surveying support: measuring volumes, cost estimation assistance</li>
+                                    <li>Project management support: coordinating small tasks, attending site meetings</li>
+                                    <li>Construction management: liaising with contractors, scheduling, ensuring site safety basics</li>
+                                    <li>Steel design involvement: basic checks or coordination with structural team</li>
+                                </ul>
+                                
+                                <h4 class="font-medium mt-4 mb-2">Learnings/Highlights:</h4>
+                                <p>Collaborating with multidisciplinary teams, mastering precise surveying techniques, understanding road construction workflows, site coordination under MoWT standards.</p>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Affiliations -->
+    <section id="affiliations" class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Professional Affiliations</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-6 rounded-xl card-hover transition duration-300 animate-fade-in">
+                    <div class="flex items-start">
+                        <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                            <i class="fas fa-user-tie text-primary text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Uganda Institution of Professional Engineers (UIPE)</h3>
+                            <p class="text-gray-700">Student Member since 2022</p>
+                            <p class="mt-2">Participating in professional development opportunities and networking with experienced engineers in Uganda.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl card-hover transition duration-300 animate-fade-in">
+                    <div class="flex items-start">
+                        <div class="bg-primary/10 p-3 rounded-lg mr-4">
+                            <i class="fas fa-users text-primary text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Makerere Engineering Society</h3>
+                            <p class="text-gray-700">Student Member | Former Cabinet Member</p>
+                            <p class="mt-2">Actively involved in engineering student activities, events organization, and representation of student interests at the faculty level.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center animate-fade-in">
+                <a href="Keith_Kwehangana_CV.pdf" download class="inline-flex items-center bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-secondary transition shadow-lg">
+    <i class="fas fa-download mr-2"></i> Download My CV
+</a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 bg-gray-50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-2 text-center">Get In Touch</h2>
+            <p class="text-xl text-center mb-12 text-gray-
+
+600">Let's Build Something Great Together</p>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="animate-fade-in">
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h3 class="text-xl font-semibold mb-4">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 p-2 rounded-full mr-4">
+                                    <i class="fas fa-envelope text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium">Email</h4>
+                                    <a href="mailto:keithkwehangana@gmail.com" class="text-primary hover:underline">keithkwehangana@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 p-2 rounded-full mr-4">
+                                    <i class="fas fa-phone text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium">Phone</h4>
+                                    <a href="tel:+256779546593" class="text-primary hover:underline">+256 779 546593</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 p-2 rounded-full mr-4">
+                                    <i class="fab fa-linkedin text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium">LinkedIn</h4>
+                                    <a href="https://www.linkedin.com/in/keith-kwehangana-901415222" target="_blank" class="text-primary hover:underline">Keith Kwehangana</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="animate-fade-in">
+                    <form class="bg-white p-6 rounded-xl shadow-sm">
+                        <div class="mb-4">
+                            <label for="name" class="block text-sm font-medium mb-1">Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="email" class="block text-sm font-medium mb-1">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="message" class="block text-sm font-medium mb-1">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg font-medium hover:bg-secondary transition">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#" class="text-2xl font-bold text-white">Keith Kwehangana</a>
+                    <p class="mt-2 text-gray-400">Civil Engineering Portfolio</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="https://www.linkedin.com/in/keith-kwehangana-901415222" target="_blank" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-linkedin-in text-xl"></i>
+                    </a>
+                    <a href="mailto:keithkwehangana@gmail.com" class="text-gray-400 hover:text-white transition">
+                        <i class="fas fa-envelope text-xl"></i>
+                    </a>
+                    <a href="tel:+256779546593" class="text-gray-400 hover:text-white transition">
+                        <i class="fas fa-phone text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 mb-4 md:mb-0">© 2023 Keith Kwehangana. All rights reserved.</p>
+                
+                <div class="flex space-x-6">
+                    <a href="#home" class="text-gray-400 hover:text-white transition">Home</a>
+                    <a href="#about" class="text-gray-400 hover:text-white transition">About</a>
+                    <a href="#journey" class="text-gray-400 hover:text-white transition">Journey</a>
+                    <a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 bg-primary text-white p-3 rounded-full shadow-lg hidden hover:bg-secondary transition">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Navigation active state
+        const navLinks = document.querySelectorAll('nav a');
+        const sections = document.querySelectorAll('section');
+        
+        window.addEventListener('scroll', function() {
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                
+                if (pageYOffset >= (sectionTop - 300)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Back to top button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Timeline toggles
+        const readMoreButtons = document.querySelectorAll('.read-more-btn');
+        
+        readMoreButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const details = this.nextElementSibling;
+                const icon = this.querySelector('i');
+                
+                details.classList.toggle('hidden');
+                
+                if (details.classList.contains('hidden')) {
+                    this.textContent = 'Read More';
+                    this.innerHTML = 'Read More <i class="fas fa-chevron-down ml-2 text-sm"></i>';
+                } else {
+                    this.textContent = 'Show Less';
+                    this.innerHTML = 'Show Less <i class="fas fa-chevron-up ml-2 text-sm"></i>';
+                }
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+                
+                // Close mobile menu if open
+                const mobileMenu = document.getElementById('mobile-menu');
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

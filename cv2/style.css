@@ -1,0 +1,36 @@
+/* Basic page settings */
+body, html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Canvas Background */
+canvas#bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Smooth scroll wrapper (Locomotive expects this) */
+[data-scroll-container] {
+  will-change: transform;
+  overflow: hidden;
+}
+
+/* Optional: Add section padding for better separation */
+section {
+  scroll-margin-top: 80px;
+}
+
+/* Optional: Customize selection */
+::selection {
+  background-color: rgba(29, 78, 216, 0.2);
+  color: #1e3a8a;
+}
